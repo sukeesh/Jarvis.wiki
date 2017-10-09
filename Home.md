@@ -5,11 +5,11 @@ Jarvis is a simple personal assistant for **Linux** and **MacOS** which works on
 See a video: <a href="https://www.youtube.com/watch?v=PR-nxqmG3V8"> Jarvis Working </a>
 
 **Jarvis for Users:** 
-*   <a href="https://github.com/krishnapaul242/Jarvis/wiki/Running-Jarvis">Running Jarvis</a>
-*   <a href="https://github.com/krishnapaul242/Jarvis/wiki/Getting-started-with-Jarvis"> Getting started with Jarvis</a>
+*   <a href="https://github.com/sukeesh/Jarvis/wiki/Running-Jarvis">Running Jarvis</a>
+*   <a href="https://github.com/sukeesh/Jarvis/wiki/Getting-started-with-Jarvis"> Getting started with Jarvis</a>
 
 **Jarvis for Contributers:** 
-* <a href="https://github.com/krishnapaul242/Jarvis/wiki/Contributing-to-Jarvis">Contributing to Jarvis</a>
-* <a href="https://github.com/krishnapaul242/Jarvis/wiki/Run-Tests-on-Jarvis">Run tests on Jarvis</a>
+* <a href="https://github.com/sukeesh/Jarvis/wiki/Contributing-to-Jarvis">Contributing to Jarvis</a>
+* <a href="https://github.com/sukeesh/Jarvis/wiki/Run-Tests-on-Jarvis">Run tests on Jarvis</a>
 
 
