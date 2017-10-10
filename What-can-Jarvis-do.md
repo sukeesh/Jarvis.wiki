@@ -8,5 +8,5 @@
 * Jarvis can do calculations for you.
 * You're a cricket fan. Jarvis will be your perfect partner.
 * You can manage your Facebook and Twitter from Jarvis.
-* Jarvis will tell you if you need an umbrella.
+* Jarvis will tell you if you need an umbrella for today.
 * You can easily check weather and time of any city or place.
